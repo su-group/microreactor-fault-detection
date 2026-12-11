@@ -1,0 +1,4 @@
+Dataset,Description,Duration_min,Samples,Variables,Sampling_Rate_Hz,Fault_Type,Fault_Injection_s,Affected_Variables,Batch_ID,Batch_Corrected,Train_Split,Purpose
+DS0,Normal operation (Training),83.7,5019,18,1.0,None,N/A,N/A,batch_1,False,"60% train, 10% val, 30% test",Model training & threshold
+DS1,Pump failure (Test),46.3,2777,18,1.0,Abrupt,1000,"pump2_flow (direct), process_temp (indirect)",batch_2,False,N/A,Evaluation only
+DS2,Heating malfunction (Test),44.4,2664,18,1.0,Gradual,1000,"bath_temp (direct), process_temp (indirect)",batch_3,True,N/A,Evaluation only

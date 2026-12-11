@@ -1,0 +1,14 @@
+Category,Item,Specification,Supplier_Manufacturer,Purpose_Notes
+Reagent,Hydrogen peroxide solution,"≥30 wt%, GR grade","Sinopharm Chemical Reagent Co., Ltd., Shanghai, China",Oxidant (30% solution used)
+Reagent,tert-Butanol,"≥99.5%, AR grade","Sinopharm Chemical Reagent Co., Ltd., Shanghai, China",Substrate
+Reagent,Sulfuric acid,"95-98%, AR grade","Sinopharm Chemical Reagent Co., Ltd., Shanghai, China",Acid catalyst
+Sensor,Temperature sensor (PT100 RTD),"Accuracy ±0.1°C, Range -50 to 200°C","Omega Engineering, USA",Process and bath temperature monitoring
+Sensor,Mass flow controller,"Range 0-10 mL/min, Accuracy ±1% FS","Bronkhorst, Netherlands",Precise flow control for all three feeds
+Sensor,Pressure transducer,"Range 0-3 bar, Accuracy ±0.5% FS","Omega Engineering, USA",System pressure monitoring
+Sensor,Data acquisition system,"Sampling rate 1 Hz, 16-bit resolution","National Instruments, USA",Real-time data collection
+Equipment,Tubular reactor,"PTFE, ID 2 mm, Length 1.5 m",Custom fabricated,Continuous flow reactor
+Equipment,PTFE tubing,"OD 6 mm, ID 4 mm","Parker Hannifin, USA",Chemical-resistant material
+Equipment,Constant temperature bath,"25°C ± 0.1°C, 10 L capacity","Julabo, Germany",Precise temperature control
+Safety,Fume hood,Face velocity ≥100 fpm,Laboratory standard,Continuous mechanical ventilation
+Safety,Emergency eyewash,Within 10 meters of setup,Laboratory standard,Emergency decontamination
+Safety,Temperature-controlled storage,"4°C, segregated cabinet",Laboratory standard,Peroxide storage requirement

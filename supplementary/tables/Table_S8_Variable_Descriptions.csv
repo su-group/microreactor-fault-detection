@@ -1,0 +1,19 @@
+Variable_Name,Unit,Type,Typical_Range,Sensor_Type,Accuracy,Batch_Offset,DS1_Relevance,DS2_Relevance,Notes
+timestamp,s,Time,0-5000,System clock,N/A,False,Index,Index,Unix timestamp
+process_temp1,°C,Temperature,20-30,PT100 RTD,±0.1°C,True,High,High,Batch-corrected in DS2
+process_temp2,°C,Temperature,20-30,PT100 RTD,±0.1°C,True,High,High,Batch-corrected in DS2
+process_temp3,°C,Temperature,20-30,PT100 RTD,±0.1°C,True,Medium,High,Batch-corrected in DS2
+bath_temp,°C,Temperature,24.9-25.1,PT100 RTD,±0.1°C,False,Low,Critical,Precisely controlled at 25°C
+pump1_flow,mL/min,Flow,0-10,Mass flow meter,±1% FS,False,Low,Low,tert-Butanol feed
+pump2_flow,mL/min,Flow,0-10,Mass flow meter,±1% FS,False,Critical,Low,H2O2 feed (fault in DS1)
+pump3_flow,mL/min,Flow,0-10,Mass flow meter,±1% FS,False,Low,Low,H2SO4 catalyst
+outlet_temp,°C,Temperature,20-30,PT100 RTD,±0.1°C,False,Medium,High,Product stream temperature
+reactor_temp1,°C,Temperature,20-30,PT100 RTD,±0.1°C,False,Medium,High,Reactor inlet
+reactor_temp2,°C,Temperature,20-30,PT100 RTD,±0.1°C,False,Medium,High,Reactor middle
+reactor_temp3,°C,Temperature,20-30,PT100 RTD,±0.1°C,False,Low,Medium,Reactor outlet
+pressure_inlet,bar,Pressure,0-2,Pressure transducer,±0.5% FS,False,Medium,Low,System inlet
+pressure_outlet,bar,Pressure,0-2,Pressure transducer,±0.5% FS,False,Medium,Low,System outlet
+pump1_pressure,bar,Pressure,0-3,Pressure transducer,±0.5% FS,False,Low,Low,Pump 1 backpressure
+pump2_pressure,bar,Pressure,0-3,Pressure transducer,±0.5% FS,False,High,Low,Pump 2 backpressure (drops in DS1)
+heater_power,W,Power,0-500,Power meter,±2%,False,Low,Medium,Heating bath power
+cooling_flow,L/min,Flow,0-20,Flowmeter,±2% FS,False,Low,Medium,Cooling water flow

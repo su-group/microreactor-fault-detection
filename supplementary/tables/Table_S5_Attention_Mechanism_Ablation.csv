@@ -1,0 +1,4 @@
+Model,Window,Attention_Type,Parameters,DS1_F1,DS1_Precision,DS1_Recall,DS1_Delay_s,DS2_F1,DS2_Precision,DS2_Recall,DS2_Delay_s,Avg_F1,Min_F1,Avg_Delay_s,Train_Time_s,GPU_Memory_GB
+T-Transformer,70,Temporal-only,952990,0.9953,1.0,0.9907,18,0.985,1.0,0.9705,41,0.9902,0.985,29.5,1002.9,3.2
+V-Transformer,100,Variable-only,1973500,0.8564,1.0,0.7488,486,0.9802,1.0,0.9612,54,0.9183,0.8564,270.0,407.5,6.5
+HybridTransformer,70,Dual (Temporal + Variable),972800,0.9853,1.0,0.971,56,0.9791,1.0,0.959,57,0.9822,0.9791,56.5,N/A,3.5
